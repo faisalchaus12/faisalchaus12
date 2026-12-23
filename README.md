@@ -1,11 +1,13 @@
+
 <div align="center">
   <img src="./github-banner.png" width="100%" alt="Faisal Chaus | Software Developer"/>
 </div>
 
 <br/>
+
 <div align="center">
 
-# 👋 Hey there, I'm Faisal Chaus!
+# 👋 Hey, I'm Faisal Chaus!
 
 ### 💻 Computer Engineering Student | Full Stack Developer | IoT Enthusiast
 
@@ -38,25 +40,25 @@
 ### 💻 Programming Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=c,cpp,python,js" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,js" alt="Programming Languages"/>
 </p>
 
 ### 🌐 Frontend Development
 
 <p>
-<img src="https://skillicons.dev/icons?i=html,css,react,vite" />
+  <img src="https://skillicons.dev/icons?i=html,css,react,vite" alt="Frontend Skills"/>
 </p>
 
 ### 🗄️ Database
 
 <p>
-<img src="https://skillicons.dev/icons?i=mysql,mongodb" />
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb" alt="Database Skills"/>
 </p>
 
 ### ⚙️ Tools & Technologies
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,arduino" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,arduino" alt="Tools and Technologies"/>
 </p>
 
 ---
@@ -74,19 +76,16 @@ A platform designed to manage blood donation activities and connect blood donors
 A verification-based platform designed to improve trust and reliability through a structured verification process.
 
 ### 🏭 3. Industrial IoT Machine Monitoring Dashboard
-
 **React-Based Industrial Dashboard**
 
 A React-based dashboard for monitoring industrial machine data and visualizing machine performance.
 
 ### 🤖 4. Lost and Found Telegram Bot
-
 **Telegram-Based Automation Project**
 
 A Telegram-based automation project designed to simplify lost and found item reporting and communication.
 
 ### 📊 5. Dijkstra Visualizer
-
 **Graph Algorithm Visualization Project**
 
 An interactive graph algorithm visualization project demonstrating Dijkstra's shortest path algorithm.
@@ -124,13 +123,11 @@ An interactive graph algorithm visualization project demonstrating Dijkstra's sh
 <div align="center">
 
 <a href="https://github.com/faisalchaus12">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 
 <a href="https://www.linkedin.com/in/faisal-chaus-9b5230317/">
-
-<a href="https://www.linkedin.com/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 
 </div>
