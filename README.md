@@ -127,7 +127,7 @@ An interactive graph algorithm visualization project demonstrating Dijkstra's sh
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<!-- Add your LinkedIn URL when ready -->
+<a href="https://www.linkedin.com/in/faisal-chaus-9b5230317/">
 
 <a href="https://www.linkedin.com/">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
