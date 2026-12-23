@@ -1,4 +1,8 @@
+<div align="center">
+  <img src="./github-banner.png" width="100%" alt="Faisal Chaus | Software Developer"/>
+</div>
 
+<br/>
 <div align="center">
 
 # 👋 Hey there, I'm Faisal Chaus!
